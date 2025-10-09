@@ -1,0 +1,1 @@
+MyPortfolioFinal is my personal front-end development project focused on creating a beautifully designed, easy-to-navigate website. Using HTML5, CSS3 (including responsive layout), and JavaScript, I built a user-friendly and visually appealing portfolio website aimed at showcasing my work, skills, and contact information in a clear and engaging way.
